@@ -1,0 +1,8 @@
+esp32-s3/build/
+esp32-s3/sdkconfig.old
+esp32-s3/dependencies.lock
+.DS_Store
+Thumbs.db
+.vscode/
+*.pyc
+__pycache__/

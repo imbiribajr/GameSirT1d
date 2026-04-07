@@ -1,0 +1,22 @@
+#ifndef BOARD_CONFIG_H
+#define BOARD_CONFIG_H
+
+#include <stdint.h>
+#include "driver/uart.h"
+
+#define APP_MAIN_LOOP_DELAY_MS 10U
+#define APP_T1D_SCAN_RETRY_MS 2000U
+#define APP_BT_TARGET_NAME "GameSir"
+#define APP_BT_TARGET_NAME_ALT "T1d"
+#define APP_BT_AUTO_CONNECT 0
+#define APP_BT_CONNECT_ADDR "C6:86:A1:03:6E:99"
+
+#define APP_FPGA_UART_PORT UART_NUM_0
+#define APP_FPGA_UART_TX_PIN 43
+#define APP_FPGA_UART_RX_PIN 44
+#define APP_FPGA_UART_BAUD 9600
+#define APP_FPGA_AXIS_LOW_THRESHOLD 384
+#define APP_FPGA_AXIS_HIGH_THRESHOLD 640
+
+#endif
+

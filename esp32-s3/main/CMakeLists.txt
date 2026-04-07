@@ -1,0 +1,15 @@
+idf_component_register(
+    SRCS
+        "app_main.c"
+        "controller_state.c"
+        "controller_uart_bridge.c"
+        "t1d_ble_host.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        driver
+        esp_event
+        esp_timer
+        nvs_flash
+        bt
+)
